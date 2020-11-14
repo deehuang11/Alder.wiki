@@ -15,7 +15,7 @@ A1: 对于一些控制设备的指令会通过P2P通道传输，如云台控制�
 
 A2: 1）添加设备时序图
 
-![时序图](images/bind_device.png)
+![设备绑定时序图](images/bind_device.png)
 
 
 2）昨天已提供（done）
